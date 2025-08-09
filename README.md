@@ -1,11 +1,11 @@
 # const ***name*** = "Leandro Nunes👩🏻‍💻";
 
-**`Web Developer`**
+**`Desenvolvedor Full Stack`**
 
 📌 Sobre mim
 
--🎓 Universitário de Analise e Desenvolvimento de Sistemas (Período: 3/5) <br/>
--💻 Desenvolvedor Web com foco no Front-End <br/>
+-🎓 Universitário de Ciência da Computação (Período: 2/8) e Analise e Desenvolvimento de Sistemas (Período: 4/5) <br/>
+-💻 Desenvolvedor Full Stack <br/>
 -🔒 Entusiasta de Cibersegurança e Inteligência Artificial <br/>
 -🎮 Amante de games, esportes e filmes <br/>
 -📍 Coordenador de Desenvolvimento na Prefeitura de Candeias do Jamari <br/>
