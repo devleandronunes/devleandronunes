@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Não acredite no meu currículo. Teste. — Leandro Nunes, Engenheiro de Software">
+  <style>
+    .h{font-family:'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif;font-weight:700}
+    .b{font-family:'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif}
+  </style>
+  <rect width="900" height="300" fill="#fbf9f8"/>
+  <!-- selo -->
+  <rect x="42" y="34" width="262" height="30" rx="6" fill="#000"/>
+  <rect x="40" y="32" width="262" height="30" rx="6" fill="#ffc71f" stroke="#000" stroke-width="2"/>
+  <text x="54" y="52" class="h" font-size="13" fill="#000">.NET + fintech, construído em público</text>
+  <!-- título -->
+  <text x="40" y="128" class="h" font-size="52" fill="#0d0d0d">Não acredite no meu</text>
+  <text x="40" y="184" class="h" font-size="52" fill="#0d0d0d">currículo. Teste.</text>
+  <text x="40" y="230" class="b" font-size="18" fill="#555">Leandro Nunes · Engenheiro de Software · Porto Velho (RO)</text>
+  <!-- botão -->
+  <rect x="43" y="249" width="208" height="38" rx="6" fill="#3d3d3d"/>
+  <rect x="40" y="246" width="208" height="38" rx="6" fill="#ffc71f" stroke="#000" stroke-width="2"/>
+  <text x="144" y="270" text-anchor="middle" class="h" font-size="14" fill="#000">C#/.NET · React/Next.js</text>
+  <!-- cartão -->
+  <rect x="616" y="40" width="244" height="150" rx="6" fill="#3d3d3d"/>
+  <rect x="610" y="34" width="244" height="150" rx="6" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="630" y="68" class="h" font-size="20" fill="#000">Hoje</text>
+  <text x="630" y="96" class="b" font-size="12" fill="#777">Atuação</text>
+  <text x="630" y="116" class="b" font-size="14" fill="#000">APIs RESTful · TopSaúde HUB</text>
+  <text x="630" y="146" class="b" font-size="12" fill="#777">Antes</text>
+  <text x="630" y="166" class="b" font-size="15" fill="#000">SEDAM · Governo de RO</text>
+</svg>
